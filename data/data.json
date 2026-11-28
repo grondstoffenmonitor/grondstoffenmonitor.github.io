@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-27T23:29+00:00",
+ "bijgewerkt": "2026-11-28T14:26+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -3100,10 +3100,6 @@
    "dag": true,
    "reeks": [
     [
-     "2026-05-28",
-     2861.0
-    ],
-    [
      "2026-06-04",
      3579.0
     ],
@@ -4321,5 +4317,9 @@
   "titel": "3MMI - Tuna Market Update | Weaker Demand Meets Higher Costs",
   "datum": "2026-11-23"
  },
- "fouten": []
+ "fouten": [
+  "FRED PSUGAISAUSDM: The read operation timed out",
+  "FRED PCOCOUSDM: The read operation timed out",
+  "FRED PCOFFOTMUSDM: The read operation timed out"
+ ]
 }
