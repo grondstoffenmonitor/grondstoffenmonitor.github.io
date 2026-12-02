@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02T00:07+00:00",
+ "bijgewerkt": "2026-12-02T13:17+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -141,9 +141,9 @@
    "id": "boter",
    "naam": "Boter (ZuivelNL-notering)",
    "eenheid": "per kg",
-   "waarde": 3.72,
-   "periode": "2026-11-25",
-   "verandering": -18.1,
+   "waarde": 3.63,
+   "periode": "2026-12-02",
+   "verandering": -16.0,
    "label": "op jaar",
    "bron": "https://www.zuivelnl.org/marktinformatie/zuivelnoteringen",
    "prefix": "€ ",
@@ -336,9 +336,9 @@
    "id": "karton",
    "naam": "Karton & golfkarton (NL)",
    "eenheid": "producentenprijs, index 2021=100",
-   "waarde": 121.2,
-   "periode": "2026-09",
-   "verandering": 1.5,
+   "waarde": 121.3,
+   "periode": "2026-10",
+   "verandering": 3.1,
    "label": "op jaar",
    "bron": "https://ec.europa.eu/eurostat/databrowser/view/sts_inppd_m/default/table",
    "prefix": "",
@@ -351,9 +351,9 @@
    "id": "plastic",
    "naam": "Plastic verpakking (NL)",
    "eenheid": "producentenprijs, index 2021=100",
-   "waarde": 127.4,
-   "periode": "2026-09",
-   "verandering": 7.4,
+   "waarde": 129.9,
+   "periode": "2026-10",
+   "verandering": 11.8,
    "label": "op jaar",
    "bron": "https://ec.europa.eu/eurostat/databrowser/view/sts_inppd_m/default/table",
    "prefix": "",
@@ -1291,6 +1291,10 @@
     [
      "2026-11",
      3.73
+    ],
+    [
+     "2026-12",
+     3.63
     ]
    ]
   },
@@ -2868,15 +2872,19 @@
     ],
     [
      "2026-07",
-     119.8
+     119.5
     ],
     [
      "2026-08",
-     120.0
+     119.7
     ],
     [
      "2026-09",
-     121.2
+     120.7
+    ],
+    [
+     "2026-10",
+     121.3
     ]
    ]
   },
@@ -3014,7 +3022,11 @@
     ],
     [
      "2026-09",
-     127.4
+     127.3
+    ],
+    [
+     "2026-10",
+     129.9
     ]
    ]
   },
@@ -4095,6 +4107,10 @@
     [
      "2026-11",
      87.7
+    ],
+    [
+     "2026-12",
+     85.4
     ]
    ]
   },
