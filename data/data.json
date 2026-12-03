@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-03T05:18+00:00",
+ "bijgewerkt": "2026-12-03T17:30+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
    "id": "eurusd",
    "naam": "Euro in dollar",
    "eenheid": "ECB-dagkoers",
-   "waarde": 1.0856,
-   "periode": "2026-12-02",
-   "verandering": -6.5,
+   "waarde": 1.0827,
+   "periode": "2026-12-03",
+   "verandering": -7.2,
    "label": "op jaar",
    "bron": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
    "prefix": "1 euro = ",
@@ -21,9 +21,9 @@
    "id": "wci",
    "naam": "Container Shanghai → Rotterdam",
    "eenheid": "per 40ft container",
-   "waarde": 3485.0,
-   "periode": "2026-11-26",
-   "verandering": 0.0,
+   "waarde": 3994.0,
+   "periode": "2026-12-03",
+   "verandering": 15.0,
    "label": "op week",
    "bron": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
    "prefix": "$ ",
@@ -171,9 +171,9 @@
    "id": "c1062",
    "naam": "Zetmeel & glucose (EU)",
    "eenheid": "producentenprijs, index 2021=100",
-   "waarde": 117.7,
-   "periode": "2026-09",
-   "verandering": -3.0,
+   "waarde": 120.7,
+   "periode": "2026-10",
+   "verandering": 0.3,
    "label": "op jaar",
    "bron": "https://ec.europa.eu/eurostat/databrowser/view/sts_inppd_m/default/table",
    "prefix": "",
@@ -216,9 +216,9 @@
    "id": "c1082",
    "naam": "Cacao, chocolade & snoep (EU)",
    "eenheid": "producentenprijs, index 2021=100",
-   "waarde": 150.5,
-   "periode": "2026-09",
-   "verandering": -3.5,
+   "waarde": 150.3,
+   "periode": "2026-10",
+   "verandering": -3.0,
    "label": "op jaar",
    "bron": "https://ec.europa.eu/eurostat/databrowser/view/sts_inppd_m/default/table",
    "prefix": "",
@@ -459,6 +459,10 @@
     [
      "2026-12-02",
      1.0856
+    ],
+    [
+     "2026-12-03",
+     1.0827
     ]
    ]
   },
@@ -3142,6 +3146,10 @@
     [
      "2026-11-26",
      3485.0
+    ],
+    [
+     "2026-12-03",
+     3994.0
     ]
    ]
   }
@@ -3272,15 +3280,19 @@
     ],
     [
      "2026-07",
-     130.1
+     130.0
     ],
     [
      "2026-08",
-     129.9
+     129.8
     ],
     [
      "2026-09",
-     130.3
+     130.2
+    ],
+    [
+     "2026-10",
+     130.2
     ]
    ]
   },
@@ -3418,6 +3430,10 @@
     [
      "2026-09",
      137.6
+    ],
+    [
+     "2026-10",
+     138.0
     ]
    ]
   },
@@ -3550,11 +3566,15 @@
     ],
     [
      "2026-08",
-     116.6
+     116.7
     ],
     [
      "2026-09",
      117.7
+    ],
+    [
+     "2026-10",
+     120.7
     ]
    ]
   },
@@ -3687,11 +3707,15 @@
     ],
     [
      "2026-08",
-     151.4
+     151.5
     ],
     [
      "2026-09",
-     150.5
+     150.4
+    ],
+    [
+     "2026-10",
+     150.3
     ]
    ]
   },
@@ -3829,6 +3853,10 @@
     [
      "2026-09",
      121.7
+    ],
+    [
+     "2026-10",
+     122.6
     ]
    ]
   },
@@ -3961,11 +3989,15 @@
     ],
     [
      "2026-08",
-     122.3
+     122.4
     ],
     [
      "2026-09",
-     121.7
+     121.8
+    ],
+    [
+     "2026-10",
+     121.4
     ]
    ]
   },
@@ -4252,6 +4284,10 @@
     [
      "2026-09",
      116.1
+    ],
+    [
+     "2026-10",
+     119.8
     ]
    ]
   }
