@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-02T13:17+00:00",
+ "bijgewerkt": "2026-12-03T05:18+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
    "id": "eurusd",
    "naam": "Euro in dollar",
    "eenheid": "ECB-dagkoers",
-   "waarde": 1.0907,
-   "periode": "2026-12-01",
-   "verandering": -6.3,
+   "waarde": 1.0856,
+   "periode": "2026-12-02",
+   "verandering": -6.5,
    "label": "op jaar",
    "bron": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
    "prefix": "1 euro = ",
@@ -35,10 +35,10 @@
    "groep": "Brandstof",
    "id": "diesel",
    "naam": "Diesel (pompprijs NL)",
-   "eenheid": "per liter incl. btw (excl. btw € 1,83)",
-   "waarde": 2.22,
-   "periode": "2026-11-23",
-   "verandering": 23.4,
+   "eenheid": "per liter incl. btw (excl. btw € 1,81)",
+   "waarde": 2.196,
+   "periode": "2026-11-30",
+   "verandering": 24.8,
    "label": "op jaar",
    "bron": "https://www.cbs.nl/nl-nl/cijfers/detail/80416ned",
    "prefix": "€ ",
@@ -52,8 +52,8 @@
    "naam": "Benzine Euro95 (pompprijs NL)",
    "eenheid": "per liter incl. btw (excl. btw € 1,74)",
    "waarde": 2.104,
-   "periode": "2026-11-23",
-   "verandering": 7.0,
+   "periode": "2026-11-30",
+   "verandering": 8.1,
    "label": "op jaar",
    "bron": "https://www.cbs.nl/nl-nl/cijfers/detail/80416ned",
    "prefix": "€ ",
@@ -455,6 +455,10 @@
     [
      "2026-12-01",
      1.0907
+    ],
+    [
+     "2026-12-02",
+     1.0856
     ]
    ]
   },
@@ -600,7 +604,7 @@
     ],
     [
      "2026-11",
-     2.324
+     2.2924
     ]
    ]
   },
@@ -746,7 +750,7 @@
     ],
     [
      "2026-11",
-     2.1753
+     2.1562
     ]
    ]
   },
