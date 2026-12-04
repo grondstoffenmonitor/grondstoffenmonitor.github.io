@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03T17:30+00:00",
+ "bijgewerkt": "2026-12-04T06:12+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -8,7 +8,7 @@
    "eenheid": "ECB-dagkoers",
    "waarde": 1.0827,
    "periode": "2026-12-03",
-   "verandering": -7.2,
+   "verandering": null,
    "label": "op jaar",
    "bron": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
    "prefix": "1 euro = ",
@@ -4298,6 +4298,7 @@
   "datum": "2026-11-30"
  },
  "fouten": [
+  "ECB dag (jaar): HTTP Error 503: Service Temporarily Unavailable",
   "FRED PSUGAISAUSDM: The read operation timed out",
   "FRED PCOCOUSDM: The read operation timed out",
   "FRED PCOFFOTMUSDM: The read operation timed out"
