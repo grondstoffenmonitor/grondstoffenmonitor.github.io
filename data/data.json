@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04T22:42+00:00",
+ "bijgewerkt": "2026-12-05T14:36+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -3047,10 +3047,6 @@
    "titel": "Container Shanghai → Rotterdam ($ per 40ft, laatste 6 maanden)",
    "dag": true,
    "reeks": [
-    [
-     "2026-06-04",
-     3579.0
-    ],
     [
      "2026-06-11",
      3768.0
