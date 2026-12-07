@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-06T22:34+00:00",
+ "bijgewerkt": "2026-12-07T17:18+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
    "id": "eurusd",
    "naam": "Euro in dollar",
    "eenheid": "ECB-dagkoers",
-   "waarde": 1.0801,
-   "periode": "2026-12-04",
-   "verandering": -7.4,
+   "waarde": 1.0865,
+   "periode": "2026-12-07",
+   "verandering": -6.7,
    "label": "op jaar",
    "bron": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
    "prefix": "1 euro = ",
@@ -467,6 +467,10 @@
     [
      "2026-12-04",
      1.0801
+    ],
+    [
+     "2026-12-07",
+     1.0865
     ]
    ]
   },
@@ -4293,9 +4297,9 @@
   }
  ],
  "video": {
-  "id": "iYNsoqDhi4s",
-  "titel": "3MMI - Dungeness Crab: West Coast Season & Market Outlook",
-  "datum": "2026-11-30"
+  "id": "3dif_3uC0FU",
+  "titel": "3MMI - European Seafood Market Update: What to Buy Now and What Can Wait",
+  "datum": "2026-12-07"
  },
  "fouten": [
   "FRED PSUGAISAUSDM: The read operation timed out",
