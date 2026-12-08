@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-07T17:18+00:00",
+ "bijgewerkt": "2026-12-08T04:37+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -59,66 +59,6 @@
    "prefix": "€ ",
    "suffix": "",
    "dec": 3,
-   "hoog_goed": false
-  },
-  {
-   "groep": "Brandstof",
-   "id": "stroom",
-   "naam": "Stroom (gem. variabel tarief NL)",
-   "eenheid": "per kWh incl. belasting & btw",
-   "waarde": 0.271,
-   "periode": "2026-10",
-   "verandering": -1.2,
-   "label": "op jaar",
-   "bron": "https://opendata.cbs.nl/#/CBS/nl/dataset/85592NED/table",
-   "prefix": "€ ",
-   "suffix": "",
-   "dec": 3,
-   "hoog_goed": false
-  },
-  {
-   "groep": "Brandstof",
-   "id": "gas",
-   "naam": "Gas (gem. variabel tarief NL)",
-   "eenheid": "per m³ incl. belasting & btw",
-   "waarde": 1.4233,
-   "periode": "2026-10",
-   "verandering": 8.5,
-   "label": "op jaar",
-   "bron": "https://opendata.cbs.nl/#/CBS/nl/dataset/85592NED/table",
-   "prefix": "€ ",
-   "suffix": "",
-   "dec": 3,
-   "hoog_goed": false
-  },
-  {
-   "groep": "Inflatie",
-   "id": "cpi",
-   "naam": "Inflatie Nederland (CPI)",
-   "eenheid": "alle bestedingen, prijsstijging t.o.v. een jaar eerder",
-   "waarde": 3.4,
-   "periode": "2026-11",
-   "verandering": null,
-   "label": "",
-   "bron": "https://www.cbs.nl/nl-nl/cijfers/detail/86141NED",
-   "prefix": "",
-   "suffix": "%",
-   "dec": 1,
-   "hoog_goed": false
-  },
-  {
-   "groep": "Inflatie",
-   "id": "cpi_voeding",
-   "naam": "Inflatie voedingsmiddelen",
-   "eenheid": "voeding en alcoholvrije dranken, t.o.v. een jaar eerder",
-   "waarde": -1.2,
-   "periode": "2026-10",
-   "verandering": null,
-   "label": "",
-   "bron": "https://www.cbs.nl/nl-nl/cijfers/detail/86141NED",
-   "prefix": "",
-   "suffix": "%",
-   "dec": 1,
    "hoog_goed": false
   },
   {
@@ -4302,6 +4242,8 @@
   "datum": "2026-12-07"
  },
  "fouten": [
+  "CBS inflatie: HTTP Error 403: Table 86141NED will be released at 8-12-2026 06:30:00",
+  "CBS energietarieven: HTTP Error 403: Table 85592NED will be released at 8-12-2026 06:30:00",
   "FRED PSUGAISAUSDM: The read operation timed out",
   "FRED PCOCOUSDM: The read operation timed out",
   "FRED PCOFFOTMUSDM: The read operation timed out"
