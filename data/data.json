@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-09T01:29+00:00",
+ "bijgewerkt": "2026-12-09T19:12+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
    "id": "eurusd",
    "naam": "Euro in dollar",
    "eenheid": "ECB-dagkoers",
-   "waarde": 1.0846,
-   "periode": "2026-12-08",
-   "verandering": -6.9,
+   "waarde": 1.088,
+   "periode": "2026-12-09",
+   "verandering": -6.5,
    "label": "op jaar",
    "bron": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
    "prefix": "1 euro = ",
@@ -142,8 +142,8 @@
    "naam": "Boter (ZuivelNL-notering)",
    "eenheid": "per kg",
    "waarde": 3.63,
-   "periode": "2026-12-02",
-   "verandering": -16.0,
+   "periode": "2026-12-09",
+   "verandering": -10.8,
    "label": "op jaar",
    "bron": "https://www.zuivelnl.org/marktinformatie/zuivelnoteringen",
    "prefix": "€ ",
@@ -475,6 +475,10 @@
     [
      "2026-12-08",
      1.0846
+    ],
+    [
+     "2026-12-09",
+     1.088
     ]
    ]
   },
