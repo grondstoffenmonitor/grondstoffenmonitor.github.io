@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-10T05:54+00:00",
+ "bijgewerkt": "2026-12-10T21:07+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
    "id": "eurusd",
    "naam": "Euro in dollar",
    "eenheid": "ECB-dagkoers",
-   "waarde": 1.088,
-   "periode": "2026-12-09",
-   "verandering": -6.5,
+   "waarde": 1.0855,
+   "periode": "2026-12-10",
+   "verandering": -6.7,
    "label": "op jaar",
    "bron": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
    "prefix": "1 euro = ",
@@ -21,9 +21,9 @@
    "id": "wci",
    "naam": "Container Shanghai → Rotterdam",
    "eenheid": "per 40ft container",
-   "waarde": 3994.0,
-   "periode": "2026-12-03",
-   "verandering": 15.0,
+   "waarde": 4244.0,
+   "periode": "2026-12-10",
+   "verandering": 6.0,
    "label": "op week",
    "bron": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
    "prefix": "$ ",
@@ -479,6 +479,10 @@
     [
      "2026-12-09",
      1.088
+    ],
+    [
+     "2026-12-10",
+     1.0855
     ]
    ]
   },
@@ -3174,6 +3178,10 @@
     [
      "2026-12-03",
      3994.0
+    ],
+    [
+     "2026-12-10",
+     4244.0
     ]
    ]
   }
