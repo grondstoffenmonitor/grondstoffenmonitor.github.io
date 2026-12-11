@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-11T07:49+00:00",
+ "bijgewerkt": "2026-12-11T22:01+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
    "id": "eurusd",
    "naam": "Euro in dollar",
    "eenheid": "ECB-dagkoers",
-   "waarde": 1.0855,
-   "periode": "2026-12-10",
-   "verandering": -6.7,
+   "waarde": 1.082,
+   "periode": "2026-12-11",
+   "verandering": -7.6,
    "label": "op jaar",
    "bron": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
    "prefix": "1 euro = ",
@@ -156,9 +156,9 @@
    "id": "suiker",
    "naam": "Suiker wereldmarkt",
    "eenheid": "per kg",
-   "waarde": 0.3434708874321291,
-   "periode": "2026-09",
-   "verandering": 15.8,
+   "waarde": 0.39792928041805603,
+   "periode": "2026-10",
+   "verandering": 34.9,
    "label": "op jaar",
    "bron": "https://fred.stlouisfed.org/series/PSUGAISAUSDM",
    "prefix": "€ ",
@@ -186,9 +186,9 @@
    "id": "cacao",
    "naam": "Cacao wereldmarkt",
    "eenheid": "per kg",
-   "waarde": 5.141027174892942,
-   "periode": "2026-09",
-   "verandering": -13.9,
+   "waarde": 5.125893707344192,
+   "periode": "2026-10",
+   "verandering": 0.1,
    "label": "op jaar",
    "bron": "https://fred.stlouisfed.org/series/PCOCOUSDM",
    "prefix": "€ ",
@@ -201,9 +201,9 @@
    "id": "koffie",
    "naam": "Koffie wereldmarkt (arabica)",
    "eenheid": "per kg",
-   "waarde": 6.321367036679624,
-   "periode": "2026-09",
-   "verandering": -15.8,
+   "waarde": 6.596048413090136,
+   "periode": "2026-10",
+   "verandering": -13.8,
    "label": "op jaar",
    "bron": "https://fred.stlouisfed.org/series/PCOFFOTMUSDM",
    "prefix": "€ ",
@@ -483,6 +483,10 @@
     [
      "2026-12-10",
      1.0855
+    ],
+    [
+     "2026-12-11",
+     1.082
     ]
    ]
   },
@@ -1472,7 +1476,11 @@
     ],
     [
      "2026-09",
-     0.3435
+     0.3432
+    ],
+    [
+     "2026-10",
+     0.3979
     ]
    ]
   },
@@ -1610,7 +1618,11 @@
     ],
     [
      "2026-09",
-     5.141
+     5.1229
+    ],
+    [
+     "2026-10",
+     5.1259
     ]
    ]
   },
@@ -1748,7 +1760,11 @@
     ],
     [
      "2026-09",
-     6.3214
+     6.3197
+    ],
+    [
+     "2026-10",
+     6.596
     ]
    ]
   },
@@ -4329,9 +4345,5 @@
   "titel": "3MMI - European Seafood Market Update: What to Buy Now and What Can Wait",
   "datum": "2026-12-07"
  },
- "fouten": [
-  "FRED PSUGAISAUSDM: The read operation timed out",
-  "FRED PCOCOUSDM: The read operation timed out",
-  "FRED PCOFFOTMUSDM: The read operation timed out"
- ]
+ "fouten": []
 }
