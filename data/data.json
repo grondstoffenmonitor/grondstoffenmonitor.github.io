@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11T22:01+00:00",
+ "bijgewerkt": "2026-12-12T07:46+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -3092,10 +3092,6 @@
    "dag": true,
    "reeks": [
     [
-     "2026-06-11",
-     3768.0
-    ],
-    [
      "2026-06-18",
      4342.0
     ],
@@ -4343,7 +4339,7 @@
  "video": {
   "id": "3dif_3uC0FU",
   "titel": "3MMI - European Seafood Market Update: What to Buy Now and What Can Wait",
-  "datum": "2026-12-07"
+  "datum": ""
  },
  "fouten": []
 }
