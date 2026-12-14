@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-14T05:54+00:00",
+ "bijgewerkt": "2026-12-14T22:47+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
    "id": "eurusd",
    "naam": "Euro in dollar",
    "eenheid": "ECB-dagkoers",
-   "waarde": 1.082,
-   "periode": "2026-12-11",
-   "verandering": -7.6,
+   "waarde": 1.0754,
+   "periode": "2026-12-14",
+   "verandering": -8.3,
    "label": "op jaar",
    "bron": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
    "prefix": "1 euro = ",
@@ -29,6 +29,96 @@
    "prefix": "$ ",
    "suffix": "",
    "dec": 0,
+   "hoog_goed": false
+  },
+  {
+   "groep": "Brandstof",
+   "id": "diesel",
+   "naam": "Diesel (pompprijs NL)",
+   "eenheid": "per liter incl. btw (excl. btw € 1,78)",
+   "waarde": 2.15,
+   "periode": "2026-12-07",
+   "verandering": 23.9,
+   "label": "op jaar",
+   "bron": "https://www.cbs.nl/nl-nl/cijfers/detail/80416ned",
+   "prefix": "€ ",
+   "suffix": "",
+   "dec": 3,
+   "hoog_goed": false
+  },
+  {
+   "groep": "Brandstof",
+   "id": "benzine",
+   "naam": "Benzine Euro95 (pompprijs NL)",
+   "eenheid": "per liter incl. btw (excl. btw € 1,77)",
+   "waarde": 2.138,
+   "periode": "2026-12-07",
+   "verandering": 10.4,
+   "label": "op jaar",
+   "bron": "https://www.cbs.nl/nl-nl/cijfers/detail/80416ned",
+   "prefix": "€ ",
+   "suffix": "",
+   "dec": 3,
+   "hoog_goed": false
+  },
+  {
+   "groep": "Brandstof",
+   "id": "stroom",
+   "naam": "Stroom (gem. variabel tarief NL)",
+   "eenheid": "per kWh incl. belasting & btw",
+   "waarde": 0.2809,
+   "periode": "2026-11",
+   "verandering": 2.3,
+   "label": "op jaar",
+   "bron": "https://opendata.cbs.nl/#/CBS/nl/dataset/85592NED/table",
+   "prefix": "€ ",
+   "suffix": "",
+   "dec": 3,
+   "hoog_goed": false
+  },
+  {
+   "groep": "Brandstof",
+   "id": "gas",
+   "naam": "Gas (gem. variabel tarief NL)",
+   "eenheid": "per m³ incl. belasting & btw",
+   "waarde": 1.4729,
+   "periode": "2026-11",
+   "verandering": 12.8,
+   "label": "op jaar",
+   "bron": "https://opendata.cbs.nl/#/CBS/nl/dataset/85592NED/table",
+   "prefix": "€ ",
+   "suffix": "",
+   "dec": 3,
+   "hoog_goed": false
+  },
+  {
+   "groep": "Inflatie",
+   "id": "cpi",
+   "naam": "Inflatie Nederland (CPI)",
+   "eenheid": "alle bestedingen, prijsstijging t.o.v. een jaar eerder",
+   "waarde": 3.4,
+   "periode": "2026-11",
+   "verandering": null,
+   "label": "",
+   "bron": "https://www.cbs.nl/nl-nl/cijfers/detail/86141NED",
+   "prefix": "",
+   "suffix": "%",
+   "dec": 1,
+   "hoog_goed": false
+  },
+  {
+   "groep": "Inflatie",
+   "id": "cpi_voeding",
+   "naam": "Inflatie voedingsmiddelen",
+   "eenheid": "voeding en alcoholvrije dranken, t.o.v. een jaar eerder",
+   "waarde": -1.7,
+   "periode": "2026-11",
+   "verandering": null,
+   "label": "",
+   "bron": "https://www.cbs.nl/nl-nl/cijfers/detail/86141NED",
+   "prefix": "",
+   "suffix": "%",
+   "dec": 1,
    "hoog_goed": false
   },
   {
@@ -397,6 +487,10 @@
     [
      "2026-12-11",
      1.082
+    ],
+    [
+     "2026-12-14",
+     1.0754
     ]
    ]
   },
@@ -4247,13 +4341,9 @@
   }
  ],
  "video": {
-  "id": "3dif_3uC0FU",
-  "titel": "3MMI - European Seafood Market Update: What to Buy Now and What Can Wait",
-  "datum": "2026-12-07"
+  "id": "uBixresVCEI",
+  "titel": "3MMI - Q1 2027 Seafood Outlook: What to Buy Before Lent | Cod, Pollock & Shrimp - #3MMI",
+  "datum": "2026-12-14"
  },
- "fouten": [
-  "CBS brandstof: <urlopen error [Errno 101] Network is unreachable>",
-  "CBS inflatie: <urlopen error [Errno 101] Network is unreachable>",
-  "CBS energietarieven: <urlopen error [Errno 101] Network is unreachable>"
- ]
+ "fouten": []
 }
