@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-16T07:26+00:00",
+ "bijgewerkt": "2026-12-16T16:06+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
    "id": "eurusd",
    "naam": "Euro in dollar",
    "eenheid": "ECB-dagkoers",
-   "waarde": 1.0733,
-   "periode": "2026-12-15",
-   "verandering": -8.7,
+   "waarde": 1.0704,
+   "periode": "2026-12-16",
+   "verandering": -9.1,
    "label": "op jaar",
    "bron": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
    "prefix": "1 euro = ",
@@ -142,8 +142,8 @@
    "naam": "Boter (ZuivelNL-notering)",
    "eenheid": "per kg",
    "waarde": 3.63,
-   "periode": "2026-12-09",
-   "verandering": -10.8,
+   "periode": "2026-12-16",
+   "verandering": -11.0,
    "label": "op jaar",
    "bron": "https://www.zuivelnl.org/marktinformatie/zuivelnoteringen",
    "prefix": "€ ",
@@ -246,9 +246,9 @@
    "id": "pollock_ru",
    "naam": "Pollockfilet Rusland",
    "eenheid": "per kg, EU-importprijs",
-   "waarde": 4.186922612224692,
-   "periode": "2026-09",
-   "verandering": 42.4,
+   "waarde": 4.272254210247855,
+   "periode": "2026-10",
+   "verandering": 47.0,
    "label": "op jaar",
    "bron": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
    "prefix": "$ ",
@@ -261,9 +261,9 @@
    "id": "pollock_us",
    "naam": "Pollockfilet VS",
    "eenheid": "per kg, EU-importprijs",
-   "waarde": 4.746418732273155,
-   "periode": "2026-09",
-   "verandering": 25.9,
+   "waarde": 4.936278759886267,
+   "periode": "2026-10",
+   "verandering": 34.9,
    "label": "op jaar",
    "bron": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
    "prefix": "$ ",
@@ -276,9 +276,9 @@
    "id": "pollock",
    "naam": "Pollockfilet China (Russische grondstof)",
    "eenheid": "per kg, EU-importprijs",
-   "waarde": 4.117337468504313,
-   "periode": "2026-09",
-   "verandering": 32.4,
+   "waarde": 4.201155282445169,
+   "periode": "2026-10",
+   "verandering": 36.2,
    "label": "op jaar",
    "bron": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
    "prefix": "$ ",
@@ -291,9 +291,9 @@
    "id": "kabeljauw",
    "naam": "Pacific cod filet China (diepvries)",
    "eenheid": "per kg, EU-importprijs",
-   "waarde": 10.388864408600183,
-   "periode": "2026-09",
-   "verandering": 38.2,
+   "waarde": 10.366492547594873,
+   "periode": "2026-10",
+   "verandering": 43.7,
    "label": "op jaar",
    "bron": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
    "prefix": "$ ",
@@ -306,9 +306,9 @@
    "id": "tilapia",
    "naam": "Tilapiafilet China (diepvries)",
    "eenheid": "per kg, EU-importprijs",
-   "waarde": 2.9983997677317453,
-   "periode": "2026-09",
-   "verandering": -4.8,
+   "waarde": 2.8454676061463475,
+   "periode": "2026-10",
+   "verandering": -2.8,
    "label": "op jaar",
    "bron": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
    "prefix": "$ ",
@@ -321,9 +321,9 @@
    "id": "pangasius",
    "naam": "Pangasiusfilet uit Vietnam (diepvries)",
    "eenheid": "per kg, EU-importprijs",
-   "waarde": 2.98005130371382,
-   "periode": "2026-09",
-   "verandering": 6.9,
+   "waarde": 2.874978244481604,
+   "periode": "2026-10",
+   "verandering": 1.1,
    "label": "op jaar",
    "bron": "https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table",
    "prefix": "$ ",
@@ -495,6 +495,10 @@
     [
      "2026-12-15",
      1.0733
+    ],
+    [
+     "2026-12-16",
+     1.0704
     ]
    ]
   },
@@ -1920,7 +1924,7 @@
     ],
     [
      "2025-07",
-     3.0536
+     3.0558
     ],
     [
      "2025-08",
@@ -1928,11 +1932,11 @@
     ],
     [
      "2025-09",
-     3.1089
+     3.111
     ],
     [
      "2025-10",
-     3.0889
+     3.0834
     ],
     [
      "2025-11",
@@ -1940,15 +1944,15 @@
     ],
     [
      "2025-12",
-     3.1656
+     3.1686
     ],
     [
      "2026-01",
-     3.1636
+     3.1656
     ],
     [
      "2026-02",
-     3.1695
+     3.1715
     ],
     [
      "2026-03",
@@ -1960,7 +1964,7 @@
     ],
     [
      "2026-05",
-     3.4904
+     3.4972
     ],
     [
      "2026-06",
@@ -1976,7 +1980,11 @@
     ],
     [
      "2026-09",
-     4.1173
+     4.1179
+    ],
+    [
+     "2026-10",
+     4.2012
     ]
    ],
    "lijnen": [
@@ -2058,7 +2066,7 @@
       ],
       [
        "2025-07",
-       2.9486
+       2.9487
       ],
       [
        "2025-08",
@@ -2090,7 +2098,7 @@
       ],
       [
        "2026-03",
-       3.1127
+       3.0974
       ],
       [
        "2026-04",
@@ -2114,7 +2122,11 @@
       ],
       [
        "2026-09",
-       4.1869
+       4.1866
+      ],
+      [
+       "2026-10",
+       4.2723
       ]
      ]
     },
@@ -2160,7 +2172,7 @@
       ],
       [
        "2024-10",
-       3.5205
+       3.519
       ],
       [
        "2024-11",
@@ -2180,7 +2192,7 @@
       ],
       [
        "2025-03",
-       3.6688
+       3.6689
       ],
       [
        "2025-04",
@@ -2188,7 +2200,7 @@
       ],
       [
        "2025-05",
-       3.5865
+       3.5866
       ],
       [
        "2025-06",
@@ -2253,6 +2265,10 @@
       [
        "2026-09",
        4.7464
+      ],
+      [
+       "2026-10",
+       4.9363
       ]
      ]
     },
@@ -2334,7 +2350,7 @@
       ],
       [
        "2025-07",
-       3.0536
+       3.0558
       ],
       [
        "2025-08",
@@ -2342,11 +2358,11 @@
       ],
       [
        "2025-09",
-       3.1089
+       3.111
       ],
       [
        "2025-10",
-       3.0889
+       3.0834
       ],
       [
        "2025-11",
@@ -2354,15 +2370,15 @@
       ],
       [
        "2025-12",
-       3.1656
+       3.1686
       ],
       [
        "2026-01",
-       3.1636
+       3.1656
       ],
       [
        "2026-02",
-       3.1695
+       3.1715
       ],
       [
        "2026-03",
@@ -2374,7 +2390,7 @@
       ],
       [
        "2026-05",
-       3.4904
+       3.4972
       ],
       [
        "2026-06",
@@ -2390,7 +2406,11 @@
       ],
       [
        "2026-09",
-       4.1173
+       4.1179
+      ],
+      [
+       "2026-10",
+       4.2012
       ]
      ]
     }
@@ -2526,11 +2546,15 @@
     ],
     [
      "2026-08",
-     10.8548
+     10.9006
     ],
     [
      "2026-09",
-     10.3889
+     10.3968
+    ],
+    [
+     "2026-10",
+     10.3665
     ]
    ]
   },
@@ -2660,15 +2684,19 @@
     ],
     [
      "2026-07",
-     2.6783
+     2.689
     ],
     [
      "2026-08",
-     3.1365
+     3.1268
     ],
     [
      "2026-09",
-     2.9984
+     2.9982
+    ],
+    [
+     "2026-10",
+     2.8455
     ]
    ]
   },
@@ -2786,7 +2814,7 @@
     ],
     [
      "2026-04",
-     3.0055
+     3.007
     ],
     [
      "2026-05",
@@ -2798,15 +2826,19 @@
     ],
     [
      "2026-07",
-     3.0435
+     3.0455
     ],
     [
      "2026-08",
-     3.1161
+     3.1193
     ],
     [
      "2026-09",
      2.9801
+    ],
+    [
+     "2026-10",
+     2.875
     ]
    ]
   },
@@ -4347,9 +4379,7 @@
  "video": {
   "id": "uBixresVCEI",
   "titel": "3MMI - Q1 2027 Seafood Outlook: What to Buy Before Lent | Cod, Pollock & Shrimp - #3MMI",
-  "datum": ""
+  "datum": "2026-12-14"
  },
- "fouten": [
-  "Drewry WCI: HTTP Error 429: "
- ]
+ "fouten": []
 }
