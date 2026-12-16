@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-16T01:17+00:00",
+ "bijgewerkt": "2026-12-16T07:26+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -4347,7 +4347,9 @@
  "video": {
   "id": "uBixresVCEI",
   "titel": "3MMI - Q1 2027 Seafood Outlook: What to Buy Before Lent | Cod, Pollock & Shrimp - #3MMI",
-  "datum": "2026-12-14"
+  "datum": ""
  },
- "fouten": []
+ "fouten": [
+  "Drewry WCI: HTTP Error 429: "
+ ]
 }
