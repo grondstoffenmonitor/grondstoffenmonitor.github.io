@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-15T12:02+00:00",
+ "bijgewerkt": "2026-12-16T01:17+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
    "id": "eurusd",
    "naam": "Euro in dollar",
    "eenheid": "ECB-dagkoers",
-   "waarde": 1.0754,
-   "periode": "2026-12-14",
-   "verandering": -8.3,
+   "waarde": 1.0733,
+   "periode": "2026-12-15",
+   "verandering": -8.7,
    "label": "op jaar",
    "bron": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
    "prefix": "1 euro = ",
@@ -491,6 +491,10 @@
     [
      "2026-12-14",
      1.0754
+    ],
+    [
+     "2026-12-15",
+     1.0733
     ]
    ]
   },
