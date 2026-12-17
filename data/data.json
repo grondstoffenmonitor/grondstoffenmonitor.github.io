@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17T11:44+00:00",
+ "bijgewerkt": "2026-12-17T19:48+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -21,9 +21,9 @@
    "id": "wci",
    "naam": "Container Shanghai → Rotterdam",
    "eenheid": "per 40ft container",
-   "waarde": 4244.0,
-   "periode": "2026-12-10",
-   "verandering": 6.0,
+   "waarde": 4869.0,
+   "periode": "2026-12-17",
+   "verandering": 15.0,
    "label": "op week",
    "bron": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
    "prefix": "$ ",
@@ -3234,6 +3234,10 @@
     [
      "2026-12-10",
      4244.0
+    ],
+    [
+     "2026-12-17",
+     4869.0
     ]
    ]
   }
@@ -4381,5 +4385,7 @@
   "titel": "3MMI - Q1 2027 Seafood Outlook: What to Buy Before Lent | Cod, Pollock & Shrimp - #3MMI",
   "datum": "2026-12-14"
  },
- "fouten": []
+ "fouten": [
+  "ECB maand vanaf 2021: HTTP Error 503: Service Temporarily Unavailable"
+ ]
 }
