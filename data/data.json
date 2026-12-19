@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18T19:46+00:00",
+ "bijgewerkt": "2026-12-19T10:51+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -3152,10 +3152,6 @@
    "dag": true,
    "reeks": [
     [
-     "2026-06-18",
-     4342.0
-    ],
-    [
      "2026-06-25",
      4392.0
     ],
@@ -4405,5 +4401,8 @@
   "titel": "3MMI - Q1 2027 Seafood Outlook: What to Buy Before Lent | Cod, Pollock & Shrimp - #3MMI",
   "datum": "2026-12-14"
  },
- "fouten": []
+ "fouten": [
+  "FRED PSUGAISAUSDM: HTTP Error 403: Forbidden",
+  "FRED PCOFFOTMUSDM: HTTP Error 403: Forbidden"
+ ]
 }
