@@ -1,14 +1,14 @@
 {
- "bijgewerkt": "2026-12-21T13:07+00:00",
+ "bijgewerkt": "2026-12-21T22:41+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
    "id": "eurusd",
    "naam": "Euro in dollar",
    "eenheid": "ECB-dagkoers",
-   "waarde": 1.0704,
-   "periode": "2026-12-18",
-   "verandering": -8.7,
+   "waarde": 1.0707,
+   "periode": "2026-12-21",
+   "verandering": -8.6,
    "label": "op jaar",
    "bron": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
    "prefix": "1 euro = ",
@@ -507,6 +507,10 @@
     [
      "2026-12-18",
      1.0704
+    ],
+    [
+     "2026-12-21",
+     1.0707
     ]
    ]
   },
@@ -4401,7 +4405,5 @@
   "titel": "3MMI - Q1 2027 Seafood Outlook: What to Buy Before Lent | Cod, Pollock & Shrimp - #3MMI",
   "datum": "2026-12-14"
  },
- "fouten": [
-  "FRED PCOCOUSDM: HTTP Error 403: Forbidden"
- ]
+ "fouten": []
 }
