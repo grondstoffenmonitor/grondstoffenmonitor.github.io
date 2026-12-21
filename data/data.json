@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20T19:22+00:00",
+ "bijgewerkt": "2026-12-21T13:07+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -4401,5 +4401,7 @@
   "titel": "3MMI - Q1 2027 Seafood Outlook: What to Buy Before Lent | Cod, Pollock & Shrimp - #3MMI",
   "datum": "2026-12-14"
  },
- "fouten": []
+ "fouten": [
+  "FRED PCOCOUSDM: HTTP Error 403: Forbidden"
+ ]
 }
