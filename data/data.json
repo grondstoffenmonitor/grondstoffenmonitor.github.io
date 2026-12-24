@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23T20:45+00:00",
+ "bijgewerkt": "2026-12-24T12:34+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -36,9 +36,9 @@
    "id": "diesel",
    "naam": "Diesel (pompprijs NL)",
    "eenheid": "per liter incl. btw (excl. btw € 1,69)",
-   "waarde": 2.048,
-   "periode": "2026-12-14",
-   "verandering": 20.0,
+   "waarde": 2.049,
+   "periode": "2026-12-21",
+   "verandering": 23.3,
    "label": "op jaar",
    "bron": "https://www.cbs.nl/nl-nl/cijfers/detail/80416ned",
    "prefix": "€ ",
@@ -50,10 +50,10 @@
    "groep": "Brandstof",
    "id": "benzine",
    "naam": "Benzine Euro95 (pompprijs NL)",
-   "eenheid": "per liter incl. btw (excl. btw € 1,72)",
-   "waarde": 2.082,
-   "periode": "2026-12-14",
-   "verandering": 8.7,
+   "eenheid": "per liter incl. btw (excl. btw € 1,73)",
+   "waarde": 2.088,
+   "periode": "2026-12-21",
+   "verandering": 11.1,
    "label": "op jaar",
    "bron": "https://www.cbs.nl/nl-nl/cijfers/detail/80416ned",
    "prefix": "€ ",
@@ -668,7 +668,7 @@
     ],
     [
      "2026-12",
-     2.1248
+     2.0951
     ]
    ]
   },
@@ -818,7 +818,7 @@
     ],
     [
      "2026-12",
-     2.1147
+     2.103
     ]
    ]
   },
