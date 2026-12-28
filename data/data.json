@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27T19:51+00:00",
+ "bijgewerkt": "2026-12-28T14:27+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -126,9 +126,9 @@
    "id": "melk",
    "naam": "Melk (FrieslandCampina garantieprijs)",
    "eenheid": "per liter",
-   "waarde": 0.48883800000000005,
-   "periode": "2026-12",
-   "verandering": 9.1,
+   "waarde": 0.48152500000000004,
+   "periode": "2027-01",
+   "verandering": 18.4,
    "label": "op jaar",
    "bron": "https://www.frieslandcampina.com/nl/eigendom-van-boeren/garantieprijs/",
    "prefix": "€ ",
