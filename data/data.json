@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-29T21:52+00:00",
+ "bijgewerkt": "2026-12-30T12:55+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
@@ -142,7 +142,7 @@
    "naam": "Boter (ZuivelNL-notering)",
    "eenheid": "per kg",
    "waarde": 3.63,
-   "periode": "2026-12-23",
+   "periode": "2026-12-30",
    "verandering": -11.5,
    "label": "op jaar",
    "bron": "https://www.zuivelnl.org/marktinformatie/zuivelnoteringen",
