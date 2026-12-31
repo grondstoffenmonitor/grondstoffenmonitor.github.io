@@ -1,13 +1,13 @@
 {
- "bijgewerkt": "2026-12-31T13:13+00:00",
+ "bijgewerkt": "2026-12-31T21:26+00:00",
  "tegels": [
   {
    "groep": "Valuta & vracht",
    "id": "eurusd",
    "naam": "Euro in dollar",
    "eenheid": "ECB-dagkoers",
-   "waarde": 1.0597,
-   "periode": "2026-12-30",
+   "waarde": 1.0585,
+   "periode": "2026-12-31",
    "verandering": -9.9,
    "label": "op jaar",
    "bron": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
@@ -535,6 +535,10 @@
     [
      "2026-12-30",
      1.0597
+    ],
+    [
+     "2026-12-31",
+     1.0585
     ]
    ]
   },
@@ -4425,5 +4429,7 @@
   "titel": "3MMI - Q1 2027 Seafood Outlook: What to Buy Before Lent | Cod, Pollock & Shrimp - #3MMI",
   "datum": "2026-12-14"
  },
- "fouten": []
+ "fouten": [
+  "Drewry WCI: tarief Shanghai-Rotterdam niet gevonden"
+ ]
 }
